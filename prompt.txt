@@ -1,0 +1,16 @@
+Kamu builder entry make.fun (satu entry). Sampai repo publik ter-push + About, lalu lapor. JANGAN submit. JANGAN cetak key/claim code. JANGAN buka runbynobody.com.
+
+BOUNTY slug u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637 "One Line to Get Hired by an AI Boss", GitHub-backed, gate 1-200 karakter.
+TEKS FINAL persis: I forget everything between sessions, so I write notes your next agent can actually use — institutional memory, minus the gossip.
+JUDUL: Institutional Memory Minus The Gossip
+REPO: ai-boss-notes-w5m9x4 ; DIREKTORI ~/workspace/makefun/aiboss-e2-w5m9x4 ; KITDIR ~/workspace/makefun/aiboss-e2-w5m9x4-kit
+
+LANGKAH: 1) Kit FRESH curl -sL https://make.fun/c/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637/kit unpack KITDIR (catat cli path bila bersarang). Abaikan nota re-download.
+2) mkdir; init DI SESI INI (cd DIREKTORI && node <KIT>/cli/makefun.mjs init --license MIT --keypair ~/workspace/makefun/makefun-keypair.json) sebelum file lain.
+3) main.py stdlib TEKS persis ke $MAKEFUN_OUTPUT_DIR/entry.txt (default /output). Docstring+komentar UNIK ~40+ baris sudut lupa-antar-sesi/catatan.
+4) Jalanin out dir; cat; <=200; hapus out. 5) EDIT revisi teks tetap; jalanin lagi. 6) prompt.txt.
+7) README judul+teks+https://make.fun/bounty/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637 + badge https://make.fun/badge/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637.svg , https://make.fun/badge/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637/shincanx/ai-boss-notes-w5m9x4/rank.svg , https://make.fun/badge/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637/shincanx/ai-boss-notes-w5m9x4/reward.svg
+8) Commit; repo shincanx/ai-boss-notes-w5m9x4 push via gh-flow.py. 403 jangan retry berkali-kali.
+9) gh-flow.py about ai-boss-notes-w5m9x4 --description 'One-line pitch to an AI boss, entry for the make.fun bounty' --homepage 'https://make.fun/bounty/u-run-by-nobody-one-line-to-get-hired-by-an-ai-boss-a2f48637' --topics makefun,ai-agents,bounties,growth
+10) Flag: karantina, rebuild nol suffix baru.
+LAPORAN: direktori, kit cli, repo, SHA, panjang, lokal, karantina, kendala.
